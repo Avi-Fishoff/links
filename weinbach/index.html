@@ -21,34 +21,36 @@
     background:var(--bg);
     color:var(--ink);
     line-height:1.45;
-    padding:20px 10px 40px;
+    padding:14px 10px 20px;
   }
   .wrap{max-width:100%;margin:0 auto}
   .thumb{
-    width:100%;aspect-ratio:1/1;object-fit:cover;display:block;
+    width:75%;aspect-ratio:1/1;object-fit:cover;display:block;
+    margin:0 auto;
     border-radius:18px;border:1px solid #2c2f36;
   }
   h1{
-    font-size:1.8rem;line-height:1.22;text-align:center;
-    margin:20px 4px 6px;font-weight:800;letter-spacing:-.01em;
+    font-size:1.32rem;line-height:1.25;text-align:center;
+    margin:14px 4px 4px;font-weight:800;letter-spacing:-.01em;
   }
-  .byline{text-align:center;margin-bottom:16px}
-  .byline-img{width:320px;max-width:88%;height:auto;display:inline-block}
+  h1 .topic{font-size:.94em}
   .intro{
-    text-align:center;font-size:1.28rem;font-weight:700;line-height:1.35;margin:10px 6px 4px;color:#e8eaee;
+    text-align:center;font-size:1.08rem;font-weight:700;line-height:1.35;margin:8px 6px 2px;color:#e8eaee;
   }
   .subscribe{
     text-align:center;font-weight:800;color:var(--accent);
-    font-size:2rem;line-height:1.15;margin:2px 8px 30px;white-space:nowrap;
+    font-size:1.6rem;line-height:1.15;margin:2px 8px 18px;white-space:nowrap;
   }
   a.lang-btn{
     display:block;text-align:center;text-decoration:none;
-    background:var(--surface);border:1px solid #2a2d33;border-radius:20px;
+    background:var(--surface);border:1px solid #2a2d33;border-radius:18px;
     color:var(--accent);
-    font-size:2.6rem;font-weight:800;letter-spacing:.03em;line-height:1.2;
-    padding:30px 12px;margin-bottom:18px;
+    font-size:1.75rem;font-weight:800;letter-spacing:.03em;line-height:1.2;
+    padding:15px 12px;margin-bottom:12px;
   }
   a.lang-btn:active,a.lang-btn:hover{border-color:var(--accent);background:var(--surface2)}
+  .byline{text-align:center;margin-top:6px}
+  .byline-img{width:240px;max-width:70%;height:auto;display:inline-block}
 
 </style>
 </head>
@@ -56,8 +58,7 @@
 <div class="wrap">
 
   <img class="thumb" src="thumb.jpg" alt="HaRav Mendel Weinbach ztz&quot;l — The Moon and Kiddush Levanah — video thumbnail">
-  <h1>HARAV MENDEL WEINBACH ZTZ"L<br>The Moon and Kiddush Levanah</h1>
-  <p class="byline"><img class="byline-img" src="byline-avi.png" alt="By: @vi Fishoff"></p>
+  <h1>HARAV MENDEL WEINBACH ZTZ"L<br><span class="topic">The Moon and Kiddush Levanah</span></h1>
 
   <p class="intro">Watch or listen on the platform<br>that works best for you</p>
   <p class="subscribe">Remember to subscribe!</p>
@@ -65,6 +66,8 @@
   <a class="lang-btn" href="en.html">ENGLISH</a>
   <a class="lang-btn" href="he.html">עברית</a>
   <a class="lang-btn" href="es.html">ESPAÑOL</a>
+
+  <p class="byline"><img class="byline-img" src="byline-avi.png" alt="By: @vi Fishoff"></p>
 
 </div>
 </body>
