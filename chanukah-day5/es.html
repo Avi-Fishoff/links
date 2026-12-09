@@ -22,17 +22,17 @@
     background:var(--bg);
     color:var(--ink);
     line-height:1.45;
-    padding:20px 10px 40px;
+    padding:10px 8px 14px;
   }
   .wrap{max-width:100%;margin:0 auto}
   a.back{
     display:inline-block;color:var(--muted);text-decoration:none;
-    font-size:1.05rem;font-weight:700;margin:0 4px 16px;
+    font-size:.92rem;font-weight:700;margin:0 2px 8px;
   }
   a.back:active,a.back:hover{color:var(--accent)}
   section{
-    background:var(--surface);border:1px solid #2a2d33;border-radius:20px;
-    padding:22px 14px 16px;
+    background:var(--surface);border:1px solid #2a2d33;border-radius:16px;
+    padding:12px 10px 10px;
   }
   .lang-head{
     display:block;padding:0 6px 14px;margin-bottom:16px;
@@ -41,51 +41,51 @@
   .lang-name{display:block;font-size:2.8rem;font-weight:800;letter-spacing:.03em;color:var(--accent);line-height:1.15}
   .lang-title{display:block;color:#ffff00;font-size:1.25rem;font-weight:600;margin-top:6px;line-height:1.3}
   .grid{
-    display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;
+    display:flex;flex-wrap:nowrap;gap:6px;
   }
   a.box{
-    display:flex;flex-direction:column;align-items:center;gap:16px;
+    display:flex;flex:1 1 0;flex-direction:column;align-items:center;gap:5px;
     text-decoration:none;color:var(--ink);text-align:center;
     background:var(--surface2);
     border:1px solid #33373f;
-    padding:28px 4px 24px;border-radius:20px;
+    padding:10px 2px 8px;border-radius:14px;
     min-width:0;
   }
   a.box:active,a.box:hover{border-color:var(--accent)}
   .icon{
-    flex:0 0 100px;width:100px;height:100px;border-radius:26px;
+    flex:0 0 40px;width:40px;height:40px;border-radius:12px;
     display:flex;align-items:center;justify-content:center;
     color:#fff;font-weight:800;
   }
-  .icon svg{width:54px;height:54px;fill:#fff;display:block}
+  .icon svg{width:22px;height:22px;fill:#fff;display:block}
   .yt{background:#ff0000}
   .fb{background:#1877f2}
   .ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
   .tt{background:#000000;border:1px solid #3a3e46}
   .li{background:#0a66c2}
   .jp{background:#5b2a86}
-  .box .name{font-size:1.3rem;font-weight:700;line-height:1.25;width:100%;overflow-wrap:break-word}
+  .box .name{font-size:.68rem;font-weight:700;line-height:1.15;width:100%;overflow-wrap:break-word}
   .parts{
-    padding:10px 10px 4px;font-size:1.05rem;color:var(--muted);text-align:left;
+    padding:6px 4px 0;font-size:.85rem;color:var(--muted);text-align:left;
   }
   .parts a{color:var(--accent);font-weight:700;text-decoration:none}
   a.join{
     display:block;
-    background:#0f2e1f;border:1px solid #25d366;border-radius:20px;
-    padding:20px 18px;margin-top:16px;
+    background:#0f2e1f;border:1px solid #25d366;border-radius:16px;
+    padding:12px 12px;margin-top:10px;
     text-decoration:none;color:#ffffff;text-align:left;
   }
   a.join::after{content:"";display:block;clear:both}
   a.join:active,a.join:hover{border-color:#4be07f}
-  a.join .icon{float:left;width:64px;height:64px;border-radius:18px;margin:2px 14px 6px 0}
-  a.join .icon svg{width:38px;height:38px}
+  a.join .icon{float:left;width:44px;height:44px;border-radius:12px;margin:0 10px 2px 0}
+  a.join .icon svg{width:26px;height:26px}
   .wa{background:#25d366}
-  a.join .join-text{font-size:1.2rem;font-weight:600;line-height:1.45;color:#ffffff}
+  a.join .join-text{font-size:1.08rem;font-weight:700;line-height:1.35;color:#ffffff}
   a.dl{
     display:block;text-align:center;
-    background:var(--accent);border:1px solid var(--accent);border-radius:20px;
-    padding:26px 14px;margin-top:14px;
-    color:#101114;font-size:1.55rem;font-weight:800;text-decoration:none;line-height:1.4;overflow-wrap:anywhere;
+    background:var(--accent);border:1px solid var(--accent);border-radius:16px;
+    padding:12px 10px;margin-top:10px;
+    color:#101114;font-size:1.12rem;font-weight:800;text-decoration:none;line-height:1.35;overflow-wrap:anywhere;
   }
   a.dl:active,a.dl:hover{background:#ffc14d}
 
@@ -96,14 +96,11 @@
 
   <a class="back" href="index.html">← All languages</a>
 
-  <p style="text-align:center;font-size:1.08rem;font-weight:700;line-height:1.35;margin:8px 6px 2px;color:#e8eaee">Mira o escucha en la plataforma<br>que mejor te funcione</p>
-  <p style="text-align:center;font-weight:800;color:var(--accent);font-size:1.6rem;line-height:1.15;margin:2px 8px 18px">¡Recuerda suscribirte!</p>
+  <p style="text-align:center;font-size:.98rem;font-weight:700;line-height:1.3;margin:4px 6px 2px;color:#e8eaee">Mira o escucha en la plataforma<br>que mejor te funcione</p>
+  <p style="text-align:center;font-weight:800;color:var(--accent);font-size:1.28rem;line-height:1.15;margin:2px 8px 10px">¡Recuerda suscribirte!</p>
 
   <section>
-    <div class="lang-head">
-      <span class="lang-name">ESPAÑOL</span>
-      <span class="lang-title">Brillando como<br>Aharón HaKohén</span>
-    </div>
+
 
     <div class="grid">
       <a class="box" href="https://www.youtube.com/watch?v=bQURk3uLQ94">
